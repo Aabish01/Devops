@@ -1,0 +1,29 @@
+Directory strtcuture 
+Commmon Directories:-
+/       "root":-top most of the tree 
+/bin      Binary And other excetubales 
+/etc       System Configuration files
+/home      Home Directories (User data is stored here )
+/opt       optional or third party software is inatlled here 
+/tmp       Tempry space ,typlicly cleared on rebbot 
+/usr        User Repalted Programs 
+/var       Varsiable data ,mostly cahnging values 
+
+application disrcetories systems:-
+/usr/local/appliaction/differnt directoriesfrom the common directories like /binetc 
+
+Shell:-
+Default interface to linux 
+also known as cli 
+pDESKTOP-HHBM5DG:~# if it ends with $ its a normal account and if it ends with # its a root account 
+Root is the superuser ,required to install ,start or stop a applaiction 
+if there is  a ~ it is the home directory you are in 
+
+Essential linux commands:-
+pwd :- dispalys the present working directory 
+cd [dir] :- changes the current directory to dir (If you dont provide the ddirectory name it will take you to the home diectory )
+ls  :- Lists directory contents 
+ls -l :- dispaly lsits directory contensts 
+cat :- show the contents of file 
+clear :- clears the screen
+man command :- dispalywa the online manual for comamand 

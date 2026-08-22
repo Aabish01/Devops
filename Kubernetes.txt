@@ -1,2 +1,18 @@
 Kubernetes notes :-
 Hi these are my new notes 
+Linux
+ ↓
+Git
+ ↓
+Networking
+ ↓
+AWS
+ ↓
+Docker
+ ↓
+CI/CD
+ ↓
+Terraform
+ ↓
+Kubernetes
+
